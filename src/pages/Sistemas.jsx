@@ -29,7 +29,7 @@ function Sistemas() {
               cursor: 'pointer'
             }}
           >
-               Descargar Presentación / Informe PDF
+               Descargar Presentación  PDF
             </a>
           </div>
         </div>

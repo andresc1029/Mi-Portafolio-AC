@@ -89,7 +89,7 @@ function DesarrolloWeb() {
               </ul>
             </article>
 
-            {/*  Cloud & Base de Datos */}
+            {/*  Base de Datos */}
             <article className="post-card">
               <h4 className="section-label">INFRAESTRUCTURA DE DATOS</h4>
               <h2>Base de Datos en la Nube</h2>
